@@ -1,0 +1,5 @@
+
+{
+  "name": "Gem Miner - Telegram Style Mining App",
+  "description": "A web application inspired by Telegram mining games, built with React and Firebase. Features a user mining interface and an admin panel for user management. Styled with Tailwind CSS for a clean, 'blogger-style' aesthetic."
+}
